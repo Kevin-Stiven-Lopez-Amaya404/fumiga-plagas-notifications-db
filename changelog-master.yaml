@@ -2,3 +2,4 @@
 databaseChangeLog:
   - include: { file: notifications/001-schema.sql, relativeToChangelogFile: true }
   - include: { file: notifications/002-customer-preference.sql, relativeToChangelogFile: true }
+  - include: { file: notifications/003-monthly-summary-preference.sql, relativeToChangelogFile: true }
